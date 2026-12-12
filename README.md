@@ -8,7 +8,7 @@
 
 | Project | Chapter | Topic | Project file |
 | :---: | :---: | --- | --- |
-| 1 | 1 | Machine Learning Review | Word document pending |
+| 1 | 1 | Machine Learning Review | [Open Word document](https://docs.google.com/document/d/19mzlGyGmgksqFYw0GMKs_kkNxI9ETXa0/edit) |
 | 2 | 3 | Classification | [Open in Colab](https://colab.research.google.com/drive/1aivRyLFJsRQ7VZ4Jhi7HV1z7TH85nSLy?usp=sharing) |
 | 3 | 5 | Support Vector Machines | [Open in Colab](https://colab.research.google.com/drive/1RROy9IA2kp4sK34ug4FTN_6hFpytfdzw?usp=sharing) |
 | 4 | 6 | Decision Trees | [Open in Colab](https://colab.research.google.com/drive/1rXgmOVKaxXYM2Yen8FP_rU0fY1SQ-FCW?usp=sharing) |
