@@ -2,10 +2,11 @@
 **Deepika Kondur Lokaraju**<br>
 
 ## Reflection<br>
-Across these projects, I learned how to turn a question into a machine learning task, prepare data, train models, and evaluate their results. In the classification project, I used precision, recall, F1-score, and ROC curves to see where a handwritten-digit classifier made mistakes. The support vector machine and decision tree projects gave me practice comparing models and tuning their settings. Dimensionality reduction helped me understand what changes when a model uses fewer features. I also built a neural network for handwritten digits and compared bag-of-words and TF-IDF representations for SMS spam classification. These projects helped me develop skills in data preprocessing, model tuning, and visualization. I can apply the same workflow to business problems such as filtering unwanted messages, where the cost of a false positive matters when choosing how to evaluate a model.<br>
+The handwritten-digit project changed how I read model results. My classifier was good at spotting images that weren’t a 3, but it still missed quite a few actual 3s. The confusion matrix made that easy to see. Once I looked at precision and recall alongside accuracy, I had a much better idea of where the model needed work.<br>
+In the other projects, I practiced cleaning data, tuning models, and using plots to see what changed. I worked with support vector machines and decision trees, tried reducing the number of features, and trained a neural network on handwritten digits. For the spam project, I compared bag-of-words and TF-IDF. That project made the business trade-off easy to picture: if a filter sends a real customer message to spam, the team might never see it. I’d want to measure those mistakes before putting a filter to work.<br>
 
 ## AI Statement<br>
-I used generative AI to clarify machine learning concepts, draft and refine portions of Python code and notebook explanations, troubleshoot errors, and interpret model outputs. For example, it helped me develop and explain the binary digit classifier and its evaluation metrics. I reviewed the suggested code, ran it in Google Colab, and checked the outputs as I worked through the assignments.<br>
+I used generative AI when I got stuck on a concept or needed help with Python code. For the digit classifier, it helped me write parts of the code and understand what the confusion matrix was showing. I ran the code in Google Colab, checked the results, and used those results to explain what the model was doing.<br>
 
 ## Projects completed in this course<br>
 Project 1 Chapter 1: Machine Learning Review<br>
