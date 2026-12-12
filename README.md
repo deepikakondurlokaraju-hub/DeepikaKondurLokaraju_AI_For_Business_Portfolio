@@ -1,4 +1,4 @@
-# Applied AI Solutions for Business and Technology<br>
+# ![Applied AI Solutions for Business and Technology](./portfolio-banner.svg)
 **Deepika Kondur Lokaraju**<br>
 
 > [!TIP]
